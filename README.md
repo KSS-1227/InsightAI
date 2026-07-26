@@ -430,24 +430,6 @@ generated-report.png
 
 ---
 
-# 🤝 Contributing
-
-Contributions are welcome.
-
-To contribute:
-
-```bash
-Fork repository
-
-Create branch
-
-Commit changes
-
-Open Pull Request
-```
-
----
-
 # 📄 License
 
 This project is released under the MIT License.
