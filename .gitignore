@@ -1,28 +1,150 @@
+# ==========================================
+# InsightAI - .gitignore
+# ==========================================
+
+# ------------------------------------------
 # Python
-.venv/
+# ------------------------------------------
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
+*.so
+*.egg
 *.egg-info/
 .eggs/
-dist/
 build/
+dist/
+pip-wheel-metadata/
 
-# Environment
-.env
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
 
-# Logs
+# Python Version
+.python-version
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache/
+
+# Type Checking
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Ruff
+.ruff_cache/
+
+# ------------------------------------------
+# FastAPI / Uvicorn
+# ------------------------------------------
+uvicorn.log
 *.log
 
-# Node
+# ------------------------------------------
+# Environment Variables
+# ------------------------------------------
+.env
+.env.*
+!.env.example
+
+# ------------------------------------------
+# Node / React / Vite
+# ------------------------------------------
 frontend/node_modules/
 frontend/dist/
+frontend/.vite/
+frontend/.cache/
 
-# OS
-.DS_Store
-Thumbs.db
+# npm / pnpm / yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-# IDE
+# ------------------------------------------
+# IDEs
+# ------------------------------------------
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# ------------------------------------------
+# Operating System
+# ------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ------------------------------------------
+# GitHub
+# ------------------------------------------
+.github/copilot/
+
+# ------------------------------------------
+# Jupyter
+# ------------------------------------------
+.ipynb_checkpoints/
+
+# ------------------------------------------
+# Temporary Files
+# ------------------------------------------
+*.tmp
+*.temp
+*.bak
+
+# ------------------------------------------
+# Local Databases
+# ------------------------------------------
+*.db
+*.sqlite3
+
+# ------------------------------------------
+# Archives
+# ------------------------------------------
+*.zip
+*.tar
+*.gz
+*.rar
+
+# ------------------------------------------
+# Hugging Face / AI Models
+# ------------------------------------------
+*.bin
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+
+# ------------------------------------------
+# Generated Reports (Optional)
+# Uncomment if reports are generated locally
+# ------------------------------------------
+# reports/
+# outputs/
+# generated/
+
+# ------------------------------------------
+# Mac/Linux Metadata
+# ------------------------------------------
+.AppleDouble
+.LSOverride
+
+# ------------------------------------------
+# Windows Metadata
+# ------------------------------------------
+ehthumbs.db
+
+# ------------------------------------------
+# Miscellaneous
+# ------------------------------------------
+*.orig
+*.rej
