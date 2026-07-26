@@ -1,43 +1,28 @@
-# =========================
 # FastAPI
-# =========================
 fastapi==0.115.0
 uvicorn[standard]==0.30.6
 python-dotenv==1.0.1
 python-multipart==0.0.32
 
-# =========================
 # HTTP
-# =========================
 httpx==0.28.1
 
-# =========================
-# LangChain Ecosystem
-# =========================
+# LangChain
 langchain==0.3.30
 langchain-core==0.3.85
 langchain-community==0.3.31
 langgraph==0.2.76
 
-# =========================
 # Gemini
-# =========================
 langchain-google-genai==2.0.11
-google-generativeai==0.8.5
 
-# =========================
 # Tavily
-# =========================
 langchain-tavily==0.2.17
 tavily-python==0.7.26
 
-# =========================
 # Utilities
-# =========================
 pydantic==2.13.4
 pydantic-settings==2.14.2
 
-# =========================
 # Testing
-# =========================
 pytest==9.1.1
