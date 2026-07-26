@@ -20,6 +20,16 @@
 
 🚧 **Hackathon MVP — First Round Demo**
 
+---
+
+### 🌐 Live Demo
+
+| | URL |
+|---|---|
+| **Frontend** | [insight-ai-eta-olive.vercel.app](https://insight-ai-eta-olive.vercel.app) |
+| **Backend API** | [insightai-ov9n.onrender.com](https://insightai-ov9n.onrender.com) |
+| **Swagger Docs** | [insightai-ov9n.onrender.com/docs](https://insightai-ov9n.onrender.com/docs) |
+
 </div>
 
 ---
@@ -142,13 +152,10 @@ Planner Research Writer
 
 ## Deployment
 
-Frontend
-
-- Vercel
-
-Backend
-
-- Hugging Face Spaces
+| Layer | Platform | URL |
+|---|---|---|
+| Frontend | Vercel | https://insight-ai-eta-olive.vercel.app |
+| Backend | Render | https://insightai-ov9n.onrender.com |
 
 ---
 
@@ -158,17 +165,15 @@ Backend
 InsightAI
 │
 ├── backend
-│   ├── app
-│   │   ├── routers
-│   │   ├── services
-│   │   ├── schemas
-│   │   ├── core
-│   │   └── main.py
-│   │
-│   ├── agents.py
-│   ├── graph.py
-│   ├── prompts.py
-│   └── requirements.txt
+│   └── app
+│       ├── core
+│       │   ├── agents.py
+│       │   ├── graph.py
+│       │   └── prompts.py
+│       ├── routers
+│       ├── services
+│       ├── schemas
+│       └── main.py
 │
 ├── frontend
 │   ├── src
@@ -182,6 +187,8 @@ InsightAI
 │   ├── public
 │   └── package.json
 │
+├── tests
+├── .env.example
 └── README.md
 ```
 
