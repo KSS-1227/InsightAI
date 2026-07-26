@@ -3,7 +3,7 @@
 
 import logging
 from fastapi import APIRouter
-from backend.app.schemas.research import HistoryResponse
+from app.schemas.research import HistoryResponse
 
 logger = logging.getLogger("insightai.history")
 router = APIRouter(prefix="/history", tags=["History (future)"])

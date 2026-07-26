@@ -3,7 +3,7 @@
 
 import logging
 from fastapi import APIRouter
-from backend.app.schemas.research import ChatRequest
+from app.schemas.research import ChatRequest
 
 logger = logging.getLogger("insightai.chat")
 router = APIRouter(prefix="/chat", tags=["Chat (future)"])

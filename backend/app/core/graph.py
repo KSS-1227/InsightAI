@@ -3,7 +3,7 @@
 from typing import TypedDict, Annotated, List
 from langgraph.graph import StateGraph, END
 import operator
-from backend.app.core.agents import (
+from app.core.agents import (
     create_supervisor_chain,
     create_researcher_agent,
     create_writer_chain,

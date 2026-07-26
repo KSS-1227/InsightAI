@@ -23,7 +23,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from dotenv import load_dotenv
 
-from backend.app.routers import health, research, chat, upload, history
+from app.routers import health, research, chat, upload, history
 
 # Load .env from the project root
 load_dotenv(_PROJECT_ROOT / ".env")
@@ -85,18 +85,30 @@ app = FastAPI(
 )
 
 # ---------------------------------------------------------------------------
-# CORS  — allow all origins in dev; tighten via CORS_ORIGINS env var in prod
+# CORS
+# Dev:  CORS_ORIGINS=*  (default) — allows everything
+# Prod: CORS_ORIGINS=https://your-project.vercel.app,http://localhost:5173
 # ---------------------------------------------------------------------------
 _raw_origins = os.environ.get("CORS_ORIGINS", "*")
-_origins = ["*"] if _raw_origins == "*" else [o.strip() for o in _raw_origins.split(",")]
+
+if _raw_origins.strip() == "*":
+    _origins = ["*"]
+    _allow_credentials = False   # credentials + wildcard is forbidden by spec
+else:
+    # Always include local dev origin so the frontend works without re-deploy
+    _explicit = [o.strip() for o in _raw_origins.split(",") if o.strip()]
+    _origins = list(dict.fromkeys(_explicit + ["http://localhost:5173"]))
+    _allow_credentials = True
 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=_origins,
-    allow_credentials=(_raw_origins != "*"),
+    allow_credentials=_allow_credentials,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+logger.info("CORS origins: %s", _origins)
 
 # ---------------------------------------------------------------------------
 # Global exception handler — never expose raw tracebacks to callers

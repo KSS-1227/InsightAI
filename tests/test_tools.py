@@ -1,7 +1,7 @@
 import types
 import pytest
 
-import backend.app.core.agents as agents
+import app.core.agents as agents
 
 # Test that _call_llm handles different LLM APIs
 

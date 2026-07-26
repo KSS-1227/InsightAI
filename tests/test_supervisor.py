@@ -1,4 +1,4 @@
-from backend.app.core.agents import create_supervisor_chain
+from app.core.agents import create_supervisor_chain
 
 
 def test_routes_to_researcher_when_no_research():

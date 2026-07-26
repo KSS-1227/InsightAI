@@ -4,8 +4,8 @@ import logging
 from fastapi import APIRouter, HTTPException
 from fastapi.responses import StreamingResponse
 
-from backend.app.schemas.research import ResearchRequest, ResearchResponse
-from backend.app.services.research_service import stream_research, run_research_sync
+from app.schemas.research import ResearchRequest, ResearchResponse
+from app.services.research_service import stream_research, run_research_sync
 
 logger = logging.getLogger("insightai.research")
 router = APIRouter(prefix="/research", tags=["Research"])

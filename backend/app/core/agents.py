@@ -5,7 +5,7 @@ import json
 from dotenv import load_dotenv
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_tavily import TavilySearch
-from backend.app.core.prompts import (
+from app.core.prompts import (
     supervisor_prompt_template,
     researcher_prompt_template,
     writer_prompt_template,

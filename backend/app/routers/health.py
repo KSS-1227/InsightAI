@@ -4,7 +4,7 @@ import os
 import logging
 from datetime import datetime, timezone
 from fastapi import APIRouter
-from backend.app.schemas.research import HealthResponse
+from app.schemas.research import HealthResponse
 
 logger = logging.getLogger("insightai.health")
 router = APIRouter(tags=["Health"])

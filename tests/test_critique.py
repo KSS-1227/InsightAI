@@ -1,4 +1,4 @@
-from backend.app.core.agents import create_critique_chain
+from app.core.agents import create_critique_chain
 
 
 def test_approves_minimal_draft_without_calling_llm():

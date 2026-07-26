@@ -53,7 +53,7 @@ def _run_pipeline(query: str, max_iterations: int) -> list[tuple[str, dict]]:
       2. The LLM / Tavily clients are initialised only when a request arrives,
          not at server startup.
     """
-    from backend.app.core.graph import app as langgraph_app  # noqa: PLC0415
+    from app.core.graph import app as langgraph_app  # noqa: PLC0415
 
     initial_state = {
         "main_task": query,
