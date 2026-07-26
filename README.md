@@ -382,24 +382,6 @@ Display Result
 
 ---
 
-# 📸 Screenshots
-
-Replace these placeholders with project screenshots.
-
-```
-/screenshots
-
-landing-page.png
-
-research-page.png
-
-loading-screen.png
-
-generated-report.png
-```
-
----
-
 # 🛣 Roadmap
 
 ## Phase 1
