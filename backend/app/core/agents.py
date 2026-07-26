@@ -3,7 +3,7 @@
 import os
 import json
 from dotenv import load_dotenv
-from langchain_together import ChatTogether
+from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_tavily import TavilySearch
 from backend.app.core.prompts import (
     supervisor_prompt_template,
@@ -21,20 +21,19 @@ if not os.environ.get("TAVILY_API_KEY"):
         "Create a .env file in the project root with TAVILY_API_KEY=<your_key>."
     )
 
-if not os.environ.get("TOGETHER_API_KEY"):
+if not os.environ.get("GOOGLE_API_KEY"):
     raise EnvironmentError(
-        "TOGETHER_API_KEY is not set. "
-        "Create a .env file in the project root with TOGETHER_API_KEY=<your_key>."
+        "GOOGLE_API_KEY is not set. "
+        "Create a .env file in the project root with GOOGLE_API_KEY=<your_key>."
     )
 
 # --- 1. Setup LLM and Tools ---
 
-# Initialize the ChatTogether LLM (latest non-deprecated version)
-llm = ChatTogether(
-    model="mistralai/Mixtral-8x7B-Instruct-v0.1",
-    temperature=0.3,
-    max_tokens=4096,
-    together_api_key=os.environ.get("TOGETHER_API_KEY")
+# Initialize the Google Gemini LLM
+llm = ChatGoogleGenerativeAI(
+    model="gemini-2.5-flash",
+    google_api_key=os.getenv("GOOGLE_API_KEY"),
+    temperature=0,
 )
 
 # Initialize the Tavily Search Tool (official method from docs)

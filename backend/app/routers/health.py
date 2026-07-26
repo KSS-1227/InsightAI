@@ -40,7 +40,7 @@ async def health():
     `api_keys_present` is `true` only when both TOGETHER_API_KEY and
     TAVILY_API_KEY environment variables are set.
     """
-    keys_ok = bool(os.environ.get("TOGETHER_API_KEY")) and bool(
+    keys_ok = bool(os.environ.get("GOOGLE_API_KEY")) and bool(
         os.environ.get("TAVILY_API_KEY")
     )
     logger.debug("health check — keys_ok=%s", keys_ok)

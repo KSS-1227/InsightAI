@@ -64,7 +64,7 @@ app = FastAPI(
     title="InsightAI API",
     description=(
         "## Autonomous Multi-Agent Research & Fact Verification System\n\n"
-        "Powered by **LangGraph** · **LangChain** · **Together AI (Mixtral-8x7B)** · **Tavily**.\n\n"
+        "Powered by **LangGraph** · **LangChain** · **Google Gemini** · **Tavily**.\n\n"
         "### Quick start\n"
         "```bash\n"
         'curl -X POST http://localhost:8000/research \\\n'

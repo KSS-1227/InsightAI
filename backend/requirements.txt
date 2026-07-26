@@ -1,0 +1,23 @@
+# FastAPI
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-dotenv==1.0.1
+python-multipart==0.0.20
+
+# HTTP
+httpx==0.28.1
+
+# LangChain ecosystem
+langchain==0.3.30
+langchain-community==0.3.30
+langgraph==0.2.76
+
+# Gemini
+langchain-google-genai
+
+# Tavily
+langchain-tavily
+tavily-python==0.5.0
+
+# Testing
+pytest>=8.2.0
